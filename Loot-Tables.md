@@ -1,5 +1,5 @@
 # Loot Tables
-Loot Tables are needed to specify a giant phantom's loot. The following will explain how to configure them properly. For information about utilizing them to change a giant phantom's loot, please see [Giant Phantoms](https://github.com/Alex39099/PhantomSpawnControl/wiki/Giant-Phantoms#giant-phantoms).
+Loot Tables are needed to specify a giant phantom's loot. The following will explain how to configure them properly. For information about utilizing them to change a giant phantom's loot, please see [[Giant Phantoms]].
 
 All loaded and saved data is stored in _giantPhantomLootTables.yml_. Although it is theoretically possible to change data by manually changing the file if the server is stopped, it is not recommended. Please make use of the provided commands (see below).
 
