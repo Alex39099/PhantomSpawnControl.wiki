@@ -58,7 +58,7 @@ The **lootTable** attribute is a bit different to all other. It is a list of wei
 
 **Please be aware of the following:**
 - if no loot table is specified a giant phantom will drop the default vanilla loot.
-- all loot tables must be registered in order to drop. Not registered loot tables can cause the phantom to drop the default vanilla loot instead of your custom loot. Please see [Loot Tables](https://github.com/Alex39099/PhantomSpawnControl/wiki/Loot-Tables#loot-tables) for more information.
+- all loot tables must be registered in order to drop. Not registered loot tables can cause the phantom to drop the default vanilla loot instead of your custom loot. Please see [[Loot Tables]] for more information.
 - loot tables are not persistent with server restarts. So if a giant phantom spawns and you restart your server, it will drop the vanilla loot again.
 
 ## Commands
