@@ -9,9 +9,9 @@ A giant phantom has the following attributes:
 
 | Name | Type | Special Properties* | Description |
 | --- | --- | --- | --- |
-| Score | Integer | final, unique | the no rest ticks (relative) |
-| Name | String | -/- | the displayed name |
-| Size | Integer | must be >= 0 | the size |
+| score | Integer | final, unique | the no rest ticks (relative) |
+| name | String | -/- | the displayed name |
+| size | Integer | must be >= 0 | the size |
 | health | Double | must be > 0 | the health |
 | speed | Double | -/- | the speed |
 | follow_distance | Double | must be > 0 | the follow distance |
