@@ -20,7 +20,7 @@ A giant phantom has the following attributes:
 
  *_**final** = cannot be changed; **unique** = is unique among all other._
 
-For information about changing those attributes via commands (recommended), please see the commands section.
+For information about changing those attributes via commands (recommended), please see the [commands section](https://github.com/Alex39099/PhantomSpawnControl/wiki/Giant-Phantoms#commands).
 
 ### Score Attribute
 Each player on your server has a specific amount of no rest ticks. This value is increasing in the background until it gets reset, for example by entering a bed. In the _config.yml_ you already configured a minimum amount of no rest ticks (phantom_spawn.spawning_conditions.player.score.min_score) a player must have in order to get haunted by phantoms. 
