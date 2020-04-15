@@ -29,10 +29,10 @@ The following is a list of all sub commands of the command ``/phantomspawncontro
 
 | Sub-Command | Description | Note |
 | --- | --- | --- |
-| list | lists all added loot tables | -/- |
-| add <name> | adds a loot table | The loot will be copied from the chest you are looking at |
-| remove <name> | removes a loot table | -/- |
-| edit <name> loot | re-sets a loot tables own loot | The loot will be copied from the chest you are looking at |
-| edit <name> children add <child> | adds a child to a loot table | Parents children cannot be their parents again |
-| edit <name> children remove <child> | removes a child from a loot table | -/- |
-| populate <name> | opens an inventory containing the loot this loot table will drop (including children!) | -/- |
+| ``list`` | lists all added loot tables | -/- |
+| ``add <name>`` | adds a loot table | The loot will be copied from the chest you are looking at |
+| ``remove <name>`` | removes a loot table | -/- |
+| ``edit <name> loot`` | re-sets a loot tables own loot | The loot will be copied from the chest you are looking at |
+| ``edit <name> children add <child>`` | adds a child to a loot table | Parents children cannot be their parents again |
+| ``edit <name> children remove <child>`` | removes a child from a loot table | -/- |
+| ``populate <name>`` | opens an inventory containing the loot this loot table will drop (including children!) | -/- |
