@@ -1,8 +1,7 @@
-Welcome to the PhantomSpawnControl wiki! 
-
-# Navigation
+Navigation
 * [[Home]]
 * [[Installation]]
+* [[Basic Configurations (config.yml)]]
 * [[Giant Phantoms]]
   * [Configuration][GP configuration]
   * [Commands][GP commands]
