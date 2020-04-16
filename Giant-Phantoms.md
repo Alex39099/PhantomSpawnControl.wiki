@@ -31,7 +31,7 @@ The **score** attribute of a giant phantoms is relative to this value. The speci
 
 **A quick example:** Let the value in the _config.yml_ be 72000 and you configured a giant phantom with a score of 500. Then this giant phantom is able to spawn after 72500 ticks.
 
-But the **score** attribute not only configures if a giant phantom can spawn but also how likely it will spawn. The spawn chance of a giant phantom is determined by the following rules:
+But the score attribute not only configures if a giant phantom can spawn but also **how likely it will spawn**. The spawn chance of a giant phantom is determined by the following rules:
 - The no rest ticks of a player have to be above [...]min_score + **score** (see second paragraph)
 - For each additional tick above this value the giant phantom will get one additional chance to spawn until the next higher giant phantom is reached.
 - In the end a giant phantom will be chosen randomly in consideration of all chances.
