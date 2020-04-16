@@ -7,6 +7,8 @@ Navigation
 * [[Loot Tables]]
   * [Configuration][LT configuration]
   * [Commands][LT commands]
+* [[Commands]]
+* [[Permissions]]
 
 [GP configuration]: https://github.com/Alex39099/PhantomSpawnControl/wiki/Giant-Phantoms#configuration
 [GP commands]: https://github.com/Alex39099/PhantomSpawnControl/wiki/Giant-Phantoms#commands
