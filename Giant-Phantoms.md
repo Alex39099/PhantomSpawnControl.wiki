@@ -1,6 +1,6 @@
 # Giant Phantoms
 
-With PhantomSpawnControl you are able to not only control when a phantom will spawn, but also what attributes like health or damage it will have. Those customized phantoms are called **giant phantoms**. The following will explain how to configure them properly.
+With PhantomSpawnControl you are able to not only control when a phantom will spawn, but also what attributes like health or damage it will have. Those customized phantoms are called **giant phantoms**. If you not already have an idea in which this is heading, you might want to watch [xisumavoid's video](https://www.youtube.com/watch?v=k90RveOYiE0&feature=emb_logo) which has the same basic idea. The following will explain how to configure them properly.
 
 All loaded and saved data is stored in _giantPhantomsConfiguration.yml_. It is possible to change data by manually editing the file while the server is not running but please be aware that as long as you are not sure about what you are doing I would recommend sticking to the provided commands.
 
