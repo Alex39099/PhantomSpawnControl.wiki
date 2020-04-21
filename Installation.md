@@ -9,7 +9,7 @@ The currently supported versions are always updated on the [plugin page on Spigo
 
 **Please do only report bugs if you made sure to follow these steps first!**
 
-Also please note that the plugin uses [bstats](https://bstats.org/) to collect some data like a global server count. It really motivates to see my plugin is actual used so I would like you to not deactivate it. However if you really wish to you can do it via the _bstats_ folder which is created during installation process within your server's plugins folder.
+Also please note that the plugin uses [bstats](https://bstats.org/) to collect some data like a global server count. It really motivates to see my plugin is actually used so I would like you to not deactivate it. However if you really wish to you can do it via the _bstats_ folder which is created during installation process within your server's plugins folder.
 
 ## Installation
 Just put the jar file into your server's plugins folder and start your server. After the plugin was loaded by the server it will create a folder called _phantomspawncontrol_ within the plugins folder. In there you should at least find the _config.yml_. All other files will be generated after reloading the plugin or stopping the server.
