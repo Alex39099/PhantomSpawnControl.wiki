@@ -104,8 +104,16 @@ phantom_spawn:
         # Should a vanished player spawn phantoms?
         vanish_protection: false
 
+    # Options regarding worldguard (WorldGuard must be installed).
+    worldguard:
+      # Should phantoms only spawn in regions that allow mob-spawn?
+      check_flags: false
+
 # Set to true if playerdata should be saved beyond logout / server restart. Currently this just affects data deactivating phantom spawning with the toggle command. (v3.0.0)
 save_playerdata: true
+
+# Set to true if no phantom should be able to target a player who deactivated phantom spawning by command.
+playerdata_prevent_targeting: false
 
 # Configure nearly all messages.
 messages:
