@@ -10,6 +10,6 @@ The following is a list of all commands which are not already listed somewhere e
 | ``/phantomspawncontrol reload`` | reloads the plugin | -/- |
 | ``/phantomspawncontrol toggle`` | toggles phantom spawning (and targeting*) for the executing player | -/- |
 
-*must be enabled in the config. See [Basic Configurations (config.yml)] for more information. 
+*must be enabled in the config. See [Basic Configurations](https://github.com/Alex39099/PhantomSpawnControl/wiki/Basic-Configurations-%28config.yml%29) for more information. 
 
 See also: [Giant Phantom Commands](https://github.com/Alex39099/PhantomSpawnControl/wiki/Giant-Phantoms#commands), [Loot Tables Commands](https://github.com/Alex39099/PhantomSpawnControl/wiki/Loot-Tables#commands)
