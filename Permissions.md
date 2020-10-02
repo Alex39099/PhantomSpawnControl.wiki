@@ -7,6 +7,7 @@ The following is a list of all permissions.
 | General | phantomspawncontrol.* | Grants all permissions. | None |
 | General | phantomspawncontrol.stopreset | Stops reset of time_since_rest aka. score done by the plugin. | None |
 | General | phantomspawncontrol.stopspawn | Disables phantom-spawning for the specific player. | None |
+| General | phantomspawncontrol.defaultplayerstats | Stops loading of playerstats* on login | None |
 | **General** | **phantomspawncontrol.cmd.*** | **Grants access to all commands.** | **Operator** |
 | General | phantomspawncontrol.cmd.reload | Grants access to the reload command. | Operator |
 | General | phantomspawncontrol.cmd.toggle | Grants access to the toggle command. | Operator |
@@ -29,3 +30,5 @@ The following is a list of all permissions.
 | Loot Tables | phantomspawncontrol.cmd.loottables.remove | Grants access to the lootTables remove command. | Operator |
 | Loot Tables | phantomspawncontrol.cmd.loottables.populate | Grants access to the lootTables populate command. | Operator |
 | Loot Tables | phantomspawncontrol.cmd.loottables.edit | Grants access to all lootTables edit commands. | Operator |
+
+*playerstats are used to save player specific data beyond logout. At the moment this only effects the toggle command.
