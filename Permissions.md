@@ -4,7 +4,7 @@ The following is a list of all permissions.
 
 | Category | Permission | Description | default |
 | --- | --- | --- | --- |
-| General | phantomspawncontrol.* | Grants all permissions. | None |
+| **General** | **phantomspawncontrol.*** | **Grants all permissions.** | **None** |
 | General | phantomspawncontrol.stopreset | Stops reset of time_since_rest aka. score done by the plugin. | None |
 | General | phantomspawncontrol.stopspawn | Disables phantom-spawning for the specific player. | None |
 | General | phantomspawncontrol.defaultplayerstats | Stops loading of playerstats* on login | None |
