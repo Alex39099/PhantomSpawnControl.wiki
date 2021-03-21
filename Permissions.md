@@ -11,6 +11,8 @@ The following is a list of all permissions.
 | **General** | **phantomspawncontrol.cmd.*** | **Grants access to all commands.** | **Operator** |
 | General | phantomspawncontrol.cmd.reload | Grants access to the reload command. | Operator |
 | General | phantomspawncontrol.cmd.toggle | Grants access to the toggle command. | Operator |
+| General | phantomspawncontrol.cmd.toggle.other | Grants access to the toggle command for other players. | Operator |
+| General | phantomspawncontrol.cmd.playerstats | Grants access to the playerstats command. | Operator |
 | -/- | -/- | -/- | -/- |
 | **Giant Phantoms** | **phantomspawncontrol.cmd.giantPhantoms.*** | **Grants access to all giantPhantoms commands.** | **Operator** |
 | Giant Phantoms | phantomspawncontrol.cmd.giantphantoms | Grants access to the giantPhantoms command. | Operator |
