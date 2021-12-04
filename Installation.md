@@ -15,6 +15,7 @@ Also please note that the plugin uses [bstats](https://bstats.org/) to collect s
 Just put the jar file into your server's plugins folder and start your server. After the plugin was loaded by the server it will create a folder called _phantomspawncontrol_ within the plugins folder. In there you should at least find the _config.yml_. All other files will be generated after reloading the plugin or stopping the server.
 
 **Important Information:** 
+- Java 11 or higher is required to run the plugin since v4.7.0.
 - Do not delete the new created scoreboard objective called _PLUGIN_PSC_.
 - Reloading should be supported but nevertheless it is never a good idea to reload your server.
 
