@@ -8,12 +8,12 @@ The following is a list of all permissions.
 | General | phantomspawncontrol.stopreset | Stops reset of time_since_rest aka. score done by the plugin. | None |
 | General | phantomspawncontrol.stopspawn | Disables phantom-spawning for the specific player. | None |
 | General | phantomspawncontrol.defaultplayerstats | Stops loading of playerstats* on login | None |
+| General | phantomspawncontrol.updatechecker | Enables notification on login in case of a new update. | None |
 | **General** | **phantomspawncontrol.cmd.*** | **Grants access to all commands.** | **Operator** |
 | General | phantomspawncontrol.cmd.reload | Grants access to the reload command. | Operator |
 | General | phantomspawncontrol.cmd.toggle | Grants access to the toggle command. | Operator |
 | General | phantomspawncontrol.cmd.toggle.other | Grants access to the toggle command for other players. | Operator |
 | General | phantomspawncontrol.cmd.playerstats | Grants access to the playerstats command. | Operator |
-| General | phantomspawncontrol.updatechecker | Enables notification on login in case of a new update. | None |
 | -/- | -/- | -/- | -/- |
 | **Giant Phantoms** | **phantomspawncontrol.cmd.giantPhantoms.*** | **Grants access to all giantPhantoms commands.** | **Operator** |
 | Giant Phantoms | phantomspawncontrol.cmd.giantphantoms | Grants access to the giantPhantoms command. | Operator |
