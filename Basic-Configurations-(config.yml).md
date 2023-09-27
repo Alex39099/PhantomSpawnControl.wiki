@@ -14,7 +14,7 @@ Note that the 3 day mark in the function will actually be modified by the option
 
 If a player has a lower time since rest than the set value, no phantoms will spawn. Remember that this value is measured in ticks, not Minecraft days! One Minecraft day corresponds to 24000 ticks. The actual time since no rest will be reset if the player enters a bed, dies or changes to one of the enabled gamemodes in _phantom_spawn.spawning_conditions.player.score.reset_gamemodes_.
 
-Please see [phantom_spawn.spawning_conditions.spawn_chance_multiplier](https://github.com/Alex39099/PhantomSpawnControl/wiki/Basic-Configurations-%28config.yml%29/_edit#phantom_spawnspawning_conditionsspawn_chance_multiplier) for more information about the formula behind the spawning algorithm.
+Please see [phantom_spawn.spawning_conditions.spawn_chance_multiplier](https://github.com/Alex39099/PhantomSpawnControl/wiki/Basic-Configurations-%28config.yml%29/#phantom_spawnspawning_conditionsspawn_chance_multiplier) for more information about the formula behind the spawning algorithm.
 
 ## Default config.yml file
 
