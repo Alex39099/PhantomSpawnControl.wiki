@@ -1,6 +1,22 @@
 # Basic Configurations
 
-This is a work in progress but most of the configurations should be already commented within the file itself. The following is the default _config.yml_
+All basic configurations are within the _config.yml_ file located in the plugin's folder. Most of the configurations should be already commented within the file itself. The default _config.yml_ can be found at the bottom of this page. The following will provide a more detailed description of some of the configurations. Please refer to the table of contents for a quicker overview of this page.
+
+## phantom_spawn.spawning_conditions.spawn_chance_multiplier
+
+The chance of a phantom spawning in vanilla Minecraft is given by: vanilla-chance = (x - 3) / x, where x is the time since no rest in days (i.e. days * 24000 ticks). Note that this is a function in x: For x < 3 the vanilla-chance will be negative and the function converges to 1 for increasing x (time since no rest). After calculating the vanilla-chance Minecraft will compare it to a random number between 0 and 1. If this random number is less than or equal to vanilla-chance, phantoms will spawn. Hence, there will be no spawns before the 3 day mark in the formula and spawn chance increases for increasing time since no rest.
+
+With the spawn_chance_multiplier configured you simply multiply the vanilla-chance with the given value. This controls the slope of the function: A higher multiplier than 1 will result in a steeper curve and therefore in a faster increasing spawn chance. Conversely, a lower multiplier than 1 will result in a flatter curve and therefore in a slower increasing spawn chance. However, the root of the function does not change so there will be no spawns before the 3 day mark regardless of the multiplier. It may help if you visualize the vanilla-chance function with the help of one of the many plotting websites. 
+
+Note that the 3 day mark in the function will actually be modified by the option _phantom_spawn.spawning_conditions.player.score.min_score_ within the _config.yml_. Please remember that the value of this option is measured in ticks, so 3 days corresponds to 3 * 24000 = 72000 ticks (which is the default value)
+
+## phantom_spawn.spawning_conditions.player.score.min_score
+
+If a player has a lower time since rest than the set value, no phantoms will spawn. Remember that this value is measured in ticks, not Minecraft days! One Minecraft day corresponds to 24000 ticks. The actual time since no rest will be reset if the player enters a bed, dies or changes to one of the enabled gamemodes in _phantom_spawn.spawning_conditions.player.score.reset_gamemodes_.
+
+Please see [phantom_spawn.spawning_conditions.spawn_chance_multiplier](phantom_spawn.spawning_conditions.spawn_chance_multiplier) for more information about the formula behind the spawning algorithm.
+
+## Default config.yml file
 
 ``` yml
 # PhantomSpawnControl by Alex_qp
@@ -33,7 +49,8 @@ phantom_spawn:
     max_light_level: 7
     # Phantoms may spawn in packs. What should be the maximal amount of phantoms in one pack?
     max_group_size: 4
-    # This will multiply the spawn chance of the vanilla MC formula in order to in- or decrease spawning. The vanilla formula is: spawn-chance = (x - 3) / x where x is the amount of days since no rest.
+    # This will multiply the spawn chance of the vanilla MC formula in order to in- or decrease spawning.
+    # For more information, please see the wiki: https://github.com/Alex39099/PhantomSpawnControl/wiki/Basic-Configurations-%28config.yml%29
     spawn_chance_multiplier: 1.0
 
     # For each world a timer will check each player for phantom spawning. How long should it be delayed before the next attempt?
@@ -68,6 +85,7 @@ phantom_spawn:
       # Options regarding the score (time since rest).
       score:
         # Until what score should no phantom be able to spawn? Score increases every tick but resets by vanilla if the player enters a bed or dies.
+        # For more information, please see the wiki: https://github.com/Alex39099/PhantomSpawnControl/wiki/Basic-Configurations-%28config.yml%29
         min_score: 72000
         # If a player changes to an enabled gamemode his score will reset. This can be deactivated for specific players by permissions, please see the plugin's page for more information.
         reset_gamemodes:
@@ -140,4 +158,7 @@ updatechecker:
   enable: true
   notify_op_on_login: true
 
-# Additional credits: The idea for the giant_phantoms feature is inspired by Xisumavoid's vanilla tweak data pack.```
+# Additional credits: The idea for the giant_phantoms feature is inspired by Xisumavoid's vanilla tweak data pack.
+
+```
+
